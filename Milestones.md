@@ -17,6 +17,7 @@ An easy place for Lowell students to get up to date resources, easy to find info
 - College resources
 - Pathways (career pathways)
 - SAT Discussions
+- Music playlist
 
 #### Completed Features
 ##### (Ordered in most important to least important)
@@ -29,3 +30,4 @@ An easy place for Lowell students to get up to date resources, easy to find info
 - [ ] Online Resources (Textbooks etc.)
 - [ ] Class descriptions
 - [ ] Class discussions
+- [ ] Music playlist
